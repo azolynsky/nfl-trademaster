@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+play_by_play_*.csv.gz
+play_by_play_*.csv
+.DS_Store
