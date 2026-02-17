@@ -41,6 +41,52 @@ Generate a ranked table of the 100 highest-value players for a given season:
 python top100.py
 ```
 
+### Example Output
+
+#### Trade Evaluation
+
+```
+==================================================
+  NFL Trade Master — Trade Evaluator
+==================================================
+
+Enter season year (e.g. 2024) or path to PBP CSV: 2024
+
+--------------------------------------------------
+Enter Player 1 name: Josh Allen
+  Selected: J.Allen
+
+Enter Player 2 name: Lamar Jackson
+  Selected: L.Jackson
+
+==================================================
+  TRADE VALUE COMPARISON
+==================================================
+  J.Allen                   Value:    85.43
+  L.Jackson                 Value:    79.18
+--------------------------------------------------
+  Verdict: J.Allen is more valuable by 6.25 points.
+  The team receiving J.Allen wins this trade.
+```
+
+#### Top 100 Players
+
+```
+==================================================
+  NFL Trade Master — Top 100 Players
+==================================================
+
+Enter season year (e.g. 2024) or path to PBP CSV: 2024
+
+      Player    Value    PassYds    PassTD    INT    RushYds    RushTD    RecYds  ...
+  1   J.Allen    85.43     4306        40     12        531         7         0  ...
+  2   L.Jackson  79.18     4172        41      4        915         4         0  ...
+  3   J.Hurts    74.62     3858        28     12        630        14         0  ...
+  4   S.Barkley  72.15        0         0      0       2005        13       330  ...
+  5   D.Henry    68.90        0         0      0       1921        16       259  ...
+  ...
+```
+
 ## How It Works
 
 1. **Data ingestion** — Play-by-play data is downloaded from nflverse (or loaded from a local file) and aggregated into per-player season totals.
